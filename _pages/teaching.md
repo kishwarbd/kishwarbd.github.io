@@ -9,9 +9,9 @@ Parallel Computing, Modeling and Simulation, Computer Architecture and Design, O
 
 ## Previous Teaching
 * Assistant Professor - [The University of Toledo](https://www.utoledo.edu/)
-  * Non-Linear Data Structures (Fall 2022, Fall 2023, Fall 2024)
+  * Non-Linear Data Structures (Fall 2022, Fall 2023, Fall 2024, Fall 2025, Fall 2026)
   * Linear Data Structures (Spring 2023, Spring 2024)
-  * Operating Systems and System Programming (Fall 2024)
+  * Operating Systems and System Programming (Fall 2024, Spring 2025, Fall 2025, Spring 2026, Fall 2026)
     
 * Assistant Professor - [University of South Carolina Beaufort](https://www.uscb.edu)
   * Techniques of Computation (Fall 2019, Fall 2020, Fall 2021)
