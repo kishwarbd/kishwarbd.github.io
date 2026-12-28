@@ -30,13 +30,12 @@ Jason Liu](https://people.cis.fiu.edu/liux/). I worked as a Research Aide at [Ar
 * [08/2025] Paper accepted at [MemSys'25](https://www.memsys.io/).
 
 ## Selected Publications
+* Faeghe Farrokhpey, and Kishwr Ahmed, "Topology-Aware EP-ETP Communication Scheduling for Hybrid Mixture-of-Experts Training, " at [IPDPS'27](https://www.ipdps.org/).
 
-* Md. Azahar Alam, Abrar Hossain, and Kishwar Ahmed, “DFIT: A Framework for Building Instrumentation Tools Across Heterogeneous Dataflow Accelerators,” at [EuroSys'27](https://2027.eurosys.org/index.html).
+* Md. Azahar Alam, Abrar Hossain, and Kishwar Ahmed, "DFIT: A Framework for Building Instrumentation Tools Across Heterogeneous Dataflow Accelerators," at [EuroSys'27](https://2027.eurosys.org/index.html).
 
-* Md. Azahar Alam, Nandakishore Santhi, and Kishwar Ahmed, “Scalable Analytical Memory Modeling of AI Accelerators,” at [MemSys 2025](https://www.memsys.io/).
+* Samiul Ahsan Pranto, and Kishwar Ahmed, "Hyperdimensional Computing-Based Technique for Bragg Peak Analysis," at [eScience'26](https://www.escience-conference.org/2026/).
 
-* Abrar Hossain, Abubeker Abdurahman, Mohammad A. Islam, and Kishwar Ahmed, “Power-Aware Scheduling for Multi-Center HPC Electricity Cost Optimization,” at [JSSPP 2025](https://jsspp.org/).
+* Anita Esmaeilian, and Kishwar Ahmed, “From Soil to Software: Experience from a STEM Workshop on Smart Plant Care and Teachable Machines,” at [EduHPC'25](https://tcpp.cs.gsu.edu/curriculum/?q=eduHPC25).
 
-* Abrar Hossain, Abdel-Hameed A. Badawy, Mohammad A. Islam, Tapasya Patki, and Kishwar Ahmed, “HPC Application Parameter Autotuning on Edge Devices: A Bandit Learning Approach,” at [HiPC 2024](https://www.hipc.org/).
-
-* Abubeker Abdurahman, Abrar Hossain, Kevin A. Brown, Kazutomo Yoshii, and Kishwar Ahmed, “Scalable Job Scheduling and Resource Management in SST,” at [WSC 2024](https://meetings.informs.org/wordpress/wsc2024/).
+* Abrar Hossain, Abubeker Abdurahman, Mohammad A. Islam, and Kishwar Ahmed, "Power-Aware Scheduling for Multi-Center HPC Electricity Cost Optimization," at [JSSPP 2025](https://jsspp.org/).
