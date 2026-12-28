@@ -38,4 +38,4 @@ Jason Liu](https://people.cis.fiu.edu/liux/). I worked as a Research Aide at [Ar
 
 * Anita Esmaeilian, and Kishwar Ahmed, “From Soil to Software: Experience from a STEM Workshop on Smart Plant Care and Teachable Machines,” at [EduHPC'25](https://tcpp.cs.gsu.edu/curriculum/?q=eduHPC25).
 
-* Abrar Hossain, Abubeker Abdurahman, Mohammad A. Islam, and Kishwar Ahmed, "Power-Aware Scheduling for Multi-Center HPC Electricity Cost Optimization," at [JSSPP 2025](https://jsspp.org/).
+* Abrar Hossain, Abdel-Hameed A. Badawy, Mohammad A. Islam, Tapasya Patki, and Kishwar Ahmed, “HPC Application Parameter Autotuning on Edge Devices: A Bandit Learning Approach,” at [HiPC'24](https://www.hipc.org/).
