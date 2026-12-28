@@ -10,7 +10,7 @@ author_profile: true
 * Faeghe Farrokhpey (01/2025 - Present)
 
 ## MS Students
-* Samiul Ahsan Pranto (01/2025 - Present)
+* Samiul Ahsan Pranto (01/2025 - 07/2026)
 * Abrar Hossain (08/2023 - 07/2025)
 
 ## Undergraduate Students
