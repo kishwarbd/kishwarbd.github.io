@@ -15,23 +15,23 @@ Jason Liu](https://people.cis.fiu.edu/liux/). I worked as a Research Aide at [Ar
 
 ## News
 
+* [12/2026] Paper accepted at [IPDPS'27](https://www.ipdps.org/).
+
+* [11/2026] A CSSI Framework project in collaboration with FIU was funded by NSF.
+
+* [08/2026] Paper accepted at [EuroSys'27](https://2027.eurosys.org/index.html).
+
+* [07/2026] Paper accepted at [eScience'26](https://www.escience-conference.org/2026/).
+
+* [04/2026] Paper accepted at [PASC'26](https://pasc-conference.org/pasc26/).
+
 * [10/2025] TPC member at [IPDPS'26](https://www.ipdps.org/).
 
-* [09/2025] Our paper on teaching parallel and heterogeneous computing has been accepted in [EduHPC'25](https://tcpp.cs.gsu.edu/curriculum/?q=eduHPC25).
-
-* [08/2025] Our paper on AI accelerator memory model has been accepted in [MemSys'25](https://www.memsys.io/).
-
-* [03/2025] Our paper on HPC cost optimization has been accepted in [JSSPP'25](https://jsspp.org/).
-
-* [03/2025] TPC member at [HiPC'25](https://www.hipc.org/).
-
-* [10/2024] Our paper on HPC parameter autotuning has been accepted in [HiPC'24](https://www.hipc.org/).
-
-* [08/2024] A $600K project in collaboration with NMSU was funded by NSF.
+* [08/2025] Paper accepted at [MemSys'25](https://www.memsys.io/).
 
 ## Selected Publications
 
-* Anita Esmaeilian, and Kishwar Ahmed, “From Soil to Software: Experience from a STEM Workshop on Smart Plant Care and Teachable Machines,” at [EduHPC'25](https://tcpp.cs.gsu.edu/curriculum/?q=eduHPC25).
+* Md. Azahar Alam, Abrar Hossain, and Kishwar Ahmed, “DFIT: A Framework for Building Instrumentation Tools Across Heterogeneous Dataflow Accelerators,” at [EuroSys'27](https://2027.eurosys.org/index.html).
 
 * Md. Azahar Alam, Nandakishore Santhi, and Kishwar Ahmed, “Scalable Analytical Memory Modeling of AI Accelerators,” at [MemSys 2025](https://www.memsys.io/).
 
