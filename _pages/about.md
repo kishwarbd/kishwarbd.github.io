@@ -30,7 +30,7 @@ Jason Liu](https://people.cis.fiu.edu/liux/). I worked as a Research Aide at [Ar
 * [08/2025] Paper accepted at [MemSys'25](https://www.memsys.io/).
 
 ## Selected Publications
-* Faeghe Farrokhpey, and Kishwr Ahmed, "Topology-Aware EP-ETP Communication Scheduling for Hybrid Mixture-of-Experts Training, " at [IPDPS'27](https://www.ipdps.org/).
+* Faeghe Farrokhpey, and Kishwar Ahmed, "Topology-Aware EP-ETP Communication Scheduling for Hybrid Mixture-of-Experts Training, " at [IPDPS'27](https://www.ipdps.org/).
 
 * Md. Azahar Alam, Abrar Hossain, and Kishwar Ahmed, "DFIT: A Framework for Building Instrumentation Tools Across Heterogeneous Dataflow Accelerators," at [EuroSys'27](https://2027.eurosys.org/index.html).
 
